@@ -1,0 +1,208 @@
+html {
+    height: 100vh;
+    min-height: 100%;
+    max-width: 100vw;
+    box-sizing: border-box;
+    background-color:rgba(46, 111, 64, 0.16);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Rubik", sans-serif;
+    padding: 0;
+    overflow-x: hidden;   /* evita scroll horizontal */ 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+nav {
+    max-width: 100vw;
+    height: 96px;
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0rem 1rem; 
+    border-bottom: solid 1px rgba(0, 0, 0, 0.15); 
+}
+
+nav .logo {
+    padding: 1rem 0.5rem;
+    font-size: 2em;
+    font-weight: 500;
+}
+
+nav .boton {
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+    color: white;
+    background-color: #2e6f40;
+}
+
+main {
+    flex-grow: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+
+main header {
+    height: 120px;
+    width: 100%;
+    padding: 1rem;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+}
+
+main header h1, h2 {
+    margin: 0.5rem 0;
+}
+
+main header h1 {
+    font-weight: 600;
+}
+
+main header h2 {
+    margin-top: 4px;
+    font-size: 1em;
+    font-weight: 400;
+    color:rgba(0, 0, 0, 0.36);
+}
+
+main .carton {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: rgb(81, 185, 125);
+    justify-content: center;
+    margin: 20px auto;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 500px;
+}
+
+.casilla{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3ecab;
+    border-radius: 5px;
+    font-size: clamp(0.8rem, 2vw, 1.5rem);   /* Tamaño de fuente adaptable */
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+    aspect-ratio: 1/1;   /* Mantiene las casillas cuadradas */
+}
+
+.casilla.marcada {
+    background-color: #37854d;
+    color: white;
+}
+
+.casilla.gratis {
+    background-color: #ffcc00;
+    color: white;
+    cursor: default;
+    font-size: 1em;
+}
+
+button {
+    margin: 1rem;
+    padding: 0.5rem 1rem;
+    font-size: clamp(0.8rem, 2vw, 1rem);
+    border: none;
+    border-radius: 5px;
+    background-color: #2e6f40;
+    color: white;
+    cursor: pointer;
+    font-family: "Rubik", sans-serif;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+button:hover {
+    background-color: #3a8b5a;
+}
+
+footer {
+    background-color: rgb(47, 156, 111);
+    height: 96px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0rem 1rem; 
+    border-top: solid 1px rgba(0, 0, 0, 0.15); 
+   
+}
+
+footer p {
+    font-size: 1em;
+    color: rgba(14, 0, 0, 0.36);
+    
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 0.5rem 1rem;
+        gap: 0.5rem;
+    }
+
+    nav .logo {
+        font-size: 1.5em;
+        padding: 0.5rem 0;
+    }
+
+    main header {
+        padding: 0.5rem;
+        height: auto;
+    }
+
+    main .carton {
+       
+        gap: 0.3rem;
+        padding: 0.5rem;
+    }
+
+    .casilla {
+        font-size: clamp(0.6rem, 3vw, 1.2rem);
+    }
+
+    button {
+        width: 100%;
+        max-width: 200px;
+        font-size: clamp(0.7rem, 3vw, 1rem);
+    }
+
+    footer {
+        padding: 0.5rem 1rem;
+        height: auto;
+        flex-direction: column;
+        margin-top: auto;
+    }
+}
